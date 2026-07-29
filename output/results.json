@@ -1,0 +1,4243 @@
+{
+  "source": "https://www.cronos.de/referenzen",
+  "scraped_at": "2026-07-29T07:17:15+00:00",
+  "identified_at": "2026-07-29T07:17:15+00:00",
+  "resolved_at": "2026-07-29T08:26:15+00:00",
+  "count": {
+    "total_logos": 234,
+    "verified": 168,
+    "likely": 23,
+    "unresolved": 43
+  },
+  "companies": [
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0001_50Hertz_Logo.png",
+        "filename": "Asset_Logo_0001_50Hertz_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "50Hertz",
+      "confidence_hint": "normal",
+      "domain": "eurogrid.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.eurogrid.com/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "Startseite"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0001_AEW.jpg",
+        "filename": "Asset_Logo_0001_AEW.jpg",
+        "alt": null
+      },
+      "candidate_name": "AEW",
+      "confidence_hint": "low-acronym",
+      "domain": "allelitewrestling.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.allelitewrestling.com/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "AEW | All Elite Wrestling News, Videos & Events | Official Website"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0003_aggerEnergie_neu.png",
+        "filename": "Asset_Logo_0003_aggerEnergie_neu.png",
+        "alt": null
+      },
+      "candidate_name": "aggerEnergie",
+      "confidence_hint": "normal",
+      "domain": "aggerenergie.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.aggerenergie.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "AggerEnergie: Gemeinsam stark und rundum versorgt in unserer Region"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0004_alba_claim-de.png",
+        "filename": "Asset_Logo_0004_alba_claim-de.png",
+        "alt": null
+      },
+      "candidate_name": "alba",
+      "confidence_hint": "low-acronym",
+      "domain": "albaseleqtta.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.albaseleqtta.com/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Alba Seleqtta Hotel Spa Resort | Lloret de Mar | Web Oficial"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0005_alliander_neu.png",
+        "filename": "Asset_Logo_0005_alliander_neu.png",
+        "alt": null
+      },
+      "candidate_name": "alliander",
+      "confidence_hint": "normal",
+      "domain": "alliander.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.alliander.com",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Energie voor iedereen | Alliander"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0006_AMAG_logo_396x226.png",
+        "filename": "Asset_Logo_0006_AMAG_logo_396x226.png",
+        "alt": null
+      },
+      "candidate_name": "AMAG",
+      "confidence_hint": "low-acronym",
+      "domain": "amag.ch",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.amag.ch/de.html",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Das grösste Automobilunternehmen der Schweiz | AMAG"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0010_Aveniq_339x226_2021.png",
+        "filename": "Asset_Logo_0010_Aveniq_339x226_2021.png",
+        "alt": null
+      },
+      "candidate_name": "Aveniq",
+      "confidence_hint": "normal",
+      "domain": "aveniq.co",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.aveniq.co/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Aveniq | Human+AI Partner Building Businesses & Brands"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0011_AVR_neu.png",
+        "filename": "Asset_Logo_0011_AVR_neu.png",
+        "alt": null
+      },
+      "candidate_name": "AVR",
+      "confidence_hint": "low-acronym",
+      "domain": "avr-kommunal.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.avr-kommunal.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite - AVR Kommunal AöR"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0013_AU%CC%88W_4c-WEB.png",
+        "filename": "Asset_Logo_0013_AÜW_4c-WEB.png",
+        "alt": null
+      },
+      "candidate_name": "AÜW",
+      "confidence_hint": "low-acronym",
+      "domain": "arzt-wirtschaft.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.arzt-wirtschaft.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Aktuelle Nachrichten auf ARZT & WIRTSCHAFT"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0014_badenova_Logo_neu.png",
+        "filename": "Asset_Logo_0014_badenova_Logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "badenova",
+      "confidence_hint": "normal",
+      "domain": "badenova-crowdfunding.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.badenova-crowdfunding.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Badenova Crowdfunding Plattform für Freiburg & die Region"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0015_BAS-Abrechnungsservice-Logo.png",
+        "filename": "Asset_Logo_0015_BAS-Abrechnungsservice-Logo.png",
+        "alt": null
+      },
+      "candidate_name": "BAS Abrechnungsservice",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "meinchef.de",
+          "tellows.de"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0016_BASF-Logo_bw.png",
+        "filename": "Asset_Logo_0016_BASF-Logo_bw.png",
+        "alt": null
+      },
+      "candidate_name": "BASF",
+      "confidence_hint": "low-acronym",
+      "domain": "basf.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.basf.com/cn/en",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "BASF – China (Mainland)"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0017_Berliner-wasserbetriebe.png",
+        "filename": "Asset_Logo_0017_Berliner-wasserbetriebe.png",
+        "alt": null
+      },
+      "candidate_name": "Berliner wasserbetriebe",
+      "confidence_hint": "normal",
+      "domain": "bwb.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.bwb.de/de/index.php",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Ihr Wasserversorger und Abwasserentsorger in Berlin - Berliner Wasserbetriebe"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0018_best%20undertaking_Logo.png",
+        "filename": "Asset_Logo_0018_best undertaking_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "best undertaking",
+      "confidence_hint": "normal",
+      "domain": "bestundertaking.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://bestundertaking.com/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "The Brihanmumbai Electric Supply & Transport Undertaking (BEST)  |  of the Brihanmumbai Mahanagarpalika"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0020_Bonprix-Logo.png",
+        "filename": "Asset_Logo_0020_Bonprix-Logo.png",
+        "alt": null
+      },
+      "candidate_name": "Bonprix",
+      "confidence_hint": "normal",
+      "domain": "bonprix.ch",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.bonprix.ch/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Mode, Schuhe & Möbel online bestellen | bonprix"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0021_BSR_RGB.png",
+        "filename": "Asset_Logo_0021_BSR_RGB.png",
+        "alt": null
+      },
+      "candidate_name": "BSR",
+      "confidence_hint": "low-acronym",
+      "domain": "bsr.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.bsr.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Mache mit uns Berlin zur Null-Verschwendungs-Hauptstadt | BSR"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0022_BS_Energy-Logo.png",
+        "filename": "Asset_Logo_0022_BS_Energy-Logo.png",
+        "alt": null
+      },
+      "candidate_name": "BS Energy",
+      "confidence_hint": "normal",
+      "domain": "bs-energy.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.bs-energy.de/",
+        "matched_on": "og_site_name",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "bs-energy"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0023_bze_Logo.png",
+        "filename": "Asset_Logo_0023_bze_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "bze",
+      "confidence_hint": "low-acronym",
+      "domain": "bzeag.ch",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.bzeag.ch/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Willkommen bei der BZE AG"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0025_centra_logo_neu.png",
+        "filename": "Asset_Logo_0025_centra_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "centra",
+      "confidence_hint": "normal",
+      "domain": "centra.com.eg",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://centra.com.eg/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Centra"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0026_Centrica.png",
+        "filename": "Asset_Logo_0026_Centrica.png",
+        "alt": null
+      },
+      "candidate_name": "Centrica",
+      "confidence_hint": "normal",
+      "domain": "centrica.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.centrica.com/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Centrica | Home"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0029_count_care.png",
+        "filename": "Asset_Logo_0029_count_care.png",
+        "alt": null
+      },
+      "candidate_name": "count care",
+      "confidence_hint": "normal",
+      "domain": "countandcare.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.countandcare.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite | COUNT+CARE"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0032_Daiichi-Sankyo.png",
+        "filename": "Asset_Logo_0032_Daiichi-Sankyo.png",
+        "alt": null
+      },
+      "candidate_name": "Daiichi Sankyo",
+      "confidence_hint": "normal",
+      "domain": "daiichi-sankyo.eu",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.daiichi-sankyo.eu/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Europe | Daiichi Sankyo"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0036_deka_bank_logo.png",
+        "filename": "Asset_Logo_0036_deka_bank_logo.png",
+        "alt": null
+      },
+      "candidate_name": "deka bank",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "baulinks.de",
+          "depotstudent.de",
+          "welt.de",
+          "sueddeutsche.de",
+          "deka-bank.de",
+          "deka-bank.com",
+          "dekabank.de",
+          "dekabank.com",
+          "dekabank.ch",
+          "dekabank.at"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0037_deka_immobilien_logo.png",
+        "filename": "Asset_Logo_0037_deka_immobilien_logo.png",
+        "alt": null
+      },
+      "candidate_name": "deka immobilien",
+      "confidence_hint": "normal",
+      "domain": "deka-app.mpm-portal.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://deka-app.mpm-portal.de/de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "Ein starker Partner an Ihrer Seite"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0038_Deloitte_Logo.png",
+        "filename": "Asset_Logo_0038_Deloitte_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "Deloitte",
+      "confidence_hint": "normal",
+      "domain": "deloitte.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.deloitte.com/de/de.html",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Deloitte Deutschland"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0039_desertec_logo_neu.png",
+        "filename": "Asset_Logo_0039_desertec_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "desertec",
+      "confidence_hint": "normal",
+      "domain": "desertec.org",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://desertec.org/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Desertec – Wüstenstrom für nachhaltigen Wohlstand auf der ganzen Welt"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0040_DEW21_Logo.png",
+        "filename": "Asset_Logo_0040_DEW21_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "DEW21",
+      "confidence_hint": "normal",
+      "domain": "dew21.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.dew21.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Energie für Dortmund - Strom & Gas von DEW21"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0041_DONG_Energy.png",
+        "filename": "Asset_Logo_0041_DONG_Energy.png",
+        "alt": null
+      },
+      "candidate_name": "DONG Energy",
+      "confidence_hint": "normal",
+      "domain": "windkraft-journal.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://www.windkraft-journal.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 0.5,
+        "matched_text": "Windkraft-Journal - Windenergie, Solarenergie und Bioenergie - Nachrichten - Forum - Marktplatz"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0043_Duisburger_Versorgungs-_und_Verkehrsgesellschaft_logo.png",
+        "filename": "Asset_Logo_0043_Duisburger_Versorgungs-_und_Verkehrsgesellschaft_logo.png",
+        "alt": null
+      },
+      "candidate_name": "Duisburger Versorgungs und Verkehrsgesellschaft",
+      "confidence_hint": "normal",
+      "domain": "dvv.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.dvv.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Duisburger Versorgungs- und Verkehrsgesellschaft mbH - https://www.dvv.de/"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0044_duit_logo.png",
+        "filename": "Asset_Logo_0044_duit_logo.png",
+        "alt": null
+      },
+      "candidate_name": "duit",
+      "confidence_hint": "low-acronym",
+      "domain": "duit.pro",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://duit.pro/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Duit | Duit"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0045_E-Services_Menden_neu.png",
+        "filename": "Asset_Logo_0045_E-Services_Menden_neu.png",
+        "alt": null
+      },
+      "candidate_name": "E Services Menden",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-menden.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-menden.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.67,
+        "impressum_score": 1.0,
+        "matched_text": "- Stadtwerke Menden"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0046_e-wie-einfach_neu.png",
+        "filename": "Asset_Logo_0046_e-wie-einfach_neu.png",
+        "alt": null
+      },
+      "candidate_name": "e wie einfach",
+      "confidence_hint": "normal",
+      "domain": "reklamation24.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://www.reklamation24.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.33,
+        "impressum_score": 0.67,
+        "matched_text": "Reklamation24.de - Ihr Beschwerdeportal"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0047_e.wa_riss_logo.png",
+        "filename": "Asset_Logo_0047_e.wa_riss_logo.png",
+        "alt": null
+      },
+      "candidate_name": "e.wa riss",
+      "confidence_hint": "normal",
+      "domain": "ewa-netze.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.ewa-netze.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "e.wa riss Netze GmbH - Wir sind für Sie da!"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0048_EAM_logo.png",
+        "filename": "Asset_Logo_0048_EAM_logo.png",
+        "alt": null
+      },
+      "candidate_name": "EAM",
+      "confidence_hint": "low-acronym",
+      "domain": "eam.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.eam.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "EAM - Ihr Energieversorger in der Mitte Deutschlands"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0049_EGT_Energie_logo.png",
+        "filename": "Asset_Logo_0049_EGT_Energie_logo.png",
+        "alt": null
+      },
+      "candidate_name": "EGT Energie",
+      "confidence_hint": "normal",
+      "domain": "egt-energie.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.egt-energie.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Energieversorgung für unsere Heimat - seit 1896 | EGT"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0050_eichsfeldwerke2_logo.png",
+        "filename": "Asset_Logo_0050_eichsfeldwerke2_logo.png",
+        "alt": null
+      },
+      "candidate_name": "eichsfeldwerke",
+      "confidence_hint": "normal",
+      "domain": "eichsfeldwerke.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.eichsfeldwerke.de/de",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Willkommen bei den Eichsfeldwerken!"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0051_emaks_thuega_logo.png",
+        "filename": "Asset_Logo_0051_emaks_thuega_logo.png",
+        "alt": null
+      },
+      "candidate_name": "emaks thuega",
+      "confidence_hint": "normal",
+      "domain": "thuega-energie-gmbh.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://www.thuega-energie-gmbh.de/privatkunden.html",
+        "matched_on": "impressum",
+        "homepage_score": 0.5,
+        "impressum_score": 0.5,
+        "matched_text": "Privatkunden | Thüga Energie GmbH"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0052_enbw-odr_logo.png",
+        "filename": "Asset_Logo_0052_enbw-odr_logo.png",
+        "alt": null
+      },
+      "candidate_name": "enbw odr",
+      "confidence_hint": "normal",
+      "domain": "odr.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.odr.de/privatkunden",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "EnBW ODR AG - Ihr regionaler Energieversorger aus Ellwangen: www.odr.de"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0053_EnBW.png",
+        "filename": "Asset_Logo_0053_EnBW.png",
+        "alt": null
+      },
+      "candidate_name": "EnBW",
+      "confidence_hint": "low-acronym",
+      "domain": "energeasy.me",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://energeasy.me/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "Energiekosten senken mit Energeasy"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0055_enercity_CO_L_web.png",
+        "filename": "Asset_Logo_0055_enercity_CO_L_web.png",
+        "alt": null
+      },
+      "candidate_name": "enercity",
+      "confidence_hint": "normal",
+      "domain": "enercity.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.enercity.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "enercity - Ihr Energieversorger für Strom, Gas, Solar und mehr"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0057_energetica_ljubljana_logo.png",
+        "filename": "Asset_Logo_0057_energetica_ljubljana_logo.png",
+        "alt": null
+      },
+      "candidate_name": "energetica ljubljana",
+      "confidence_hint": "normal",
+      "domain": "jhl.si",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://www.jhl.si/",
+        "matched_on": "h1",
+        "homepage_score": 0.5,
+        "impressum_score": 0.0,
+        "matched_text": "Javni holdingLjubljana"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0058_Energiedienst_Holding_logo.png",
+        "filename": "Asset_Logo_0058_Energiedienst_Holding_logo.png",
+        "alt": null
+      },
+      "candidate_name": "Energiedienst Holding",
+      "confidence_hint": "check-subsidiary",
+      "domain": "wallstreet-online.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://www.wallstreet-online.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 0.5,
+        "matched_text": "Aktien | Börse | Aktienkurse | wallstreetONLINE"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0059_energieversorgung_Gaildorf.png",
+        "filename": "Asset_Logo_0059_energieversorgung_Gaildorf.png",
+        "alt": null
+      },
+      "candidate_name": "energieversorgung Gaildorf",
+      "confidence_hint": "normal",
+      "domain": "stromauskunft.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://www.stromauskunft.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 0.5,
+        "matched_text": "Strom- und Gaspreise beim Testsieger vergleichen - StromAuskunft.de"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0060_Energieversorgung_Leverkusen_logo.png",
+        "filename": "Asset_Logo_0060_Energieversorgung_Leverkusen_logo.png",
+        "alt": null
+      },
+      "candidate_name": "Energieversorgung Leverkusen",
+      "confidence_hint": "normal",
+      "domain": "evl-leverkusen.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://evl-leverkusen.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Energieversorgung Leverkusen (EVL) | Energie & Engagement für Leverkusen"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0061_Energie_AG_Obero%CC%88sterreich_Logo.png",
+        "filename": "Asset_Logo_0061_Energie_AG_Oberösterreich_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "Energie AG Oberösterreich",
+      "confidence_hint": "normal",
+      "domain": "energieag.at",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.energieag.at/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Strom- & Energieanbieter in Oberösterreich"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0062_Energie_SaarLorLux_Logo.png",
+        "filename": "Asset_Logo_0062_Energie_SaarLorLux_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "Energie SaarLorLux",
+      "confidence_hint": "normal",
+      "domain": "energie-saarlorlux.com:443",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.energie-saarlorlux.com:443/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Energie SaarLorLux – Deine Energie #vonhier für morgen"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0063_energis_logo.png",
+        "filename": "Asset_Logo_0063_energis_logo.png",
+        "alt": null
+      },
+      "candidate_name": "energis",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "energiemarie.de",
+          "energis.de",
+          "aboalarm.de",
+          "reklamation24.de"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0064_Enervie_neu.png",
+        "filename": "Asset_Logo_0064_Enervie_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Enervie",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "enervie.de"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0067_Enovos_Logo.png",
+        "filename": "Asset_Logo_0067_Enovos_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "Enovos",
+      "confidence_hint": "normal",
+      "domain": "enovos.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.enovos.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Enovos Deutschland: Grüne Energie. Denken. Planen. Machen."
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0068_ENRW_logo_neu.png",
+        "filename": "Asset_Logo_0068_ENRW_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "ENRW",
+      "confidence_hint": "low-acronym",
+      "domain": "enrw.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.enrw.de/willkommen",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Willkommen | ENRW  - Energieversorgung Rottweil"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0069_entega_02.png",
+        "filename": "Asset_Logo_0069_entega_02.png",
+        "alt": null
+      },
+      "candidate_name": "entega 02",
+      "confidence_hint": "normal",
+      "domain": "meineentega.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.meineentega.de/start.html",
+        "matched_on": "impressum",
+        "homepage_score": 0.5,
+        "impressum_score": 1.0,
+        "matched_text": "MeineENTEGA - MeineENTEGA – das ENTEGA Kundenportal"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0071_EnviaM_logo_neu.png",
+        "filename": "Asset_Logo_0071_EnviaM_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "EnviaM",
+      "confidence_hint": "normal",
+      "domain": "enviam.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.enviam.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "enviaM - Ihr regionaler Energieversorger aus Ostdeutschland"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0077_EON_neu.png",
+        "filename": "Asset_Logo_0077_EON_neu.png",
+        "alt": null
+      },
+      "candidate_name": "EON",
+      "confidence_hint": "low-acronym",
+      "domain": "t-online.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.t-online.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "News & E-Mail bei t-online | Politik, Sport, Unterhaltung & Ratgeber"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0081_Eprimo.png",
+        "filename": "Asset_Logo_0081_Eprimo.png",
+        "alt": null
+      },
+      "candidate_name": "Eprimo",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "tepto.de",
+          "energiemarie.de",
+          "check24.de",
+          "eprimo.de",
+          "eprimo.com",
+          "eprimo.at"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0082_Erdgas-Muenster_neu.png",
+        "filename": "Asset_Logo_0082_Erdgas-Muenster_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Erdgas Muenster",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "erdgas-muenster.de",
+          "companyhouse.de"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0083_erdgas_mittelsachsen_neu.png",
+        "filename": "Asset_Logo_0083_erdgas_mittelsachsen_neu.png",
+        "alt": null
+      },
+      "candidate_name": "erdgas mittelsachsen",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "gas-in.de",
+          "verivox.de",
+          "aboalarm.de",
+          "sbot-stassfurt.de",
+          "erdgas-mittelsachsen.de"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0084_Ericsson_logo.png",
+        "filename": "Asset_Logo_0084_Ericsson_logo.png",
+        "alt": null
+      },
+      "candidate_name": "Ericsson",
+      "confidence_hint": "normal",
+      "domain": "ericssonnikolatesla.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://ericssonnikolatesla.com/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Ericsson Nikola Tesla - Enlightening New Technologies"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0085_EVM-Energieversorgung_Mittelrhein_logo.png",
+        "filename": "Asset_Logo_0085_EVM-Energieversorgung_Mittelrhein_logo.png",
+        "alt": null
+      },
+      "candidate_name": "EVM Energieversorgung Mittelrhein",
+      "confidence_hint": "normal",
+      "domain": "evm.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.evm.de/privatkunden/",
+        "matched_on": "impressum",
+        "homepage_score": 0.33,
+        "impressum_score": 1.0,
+        "matched_text": "evm: Dein zuverlässiger Energieversorger aus der Region"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0086_EVN_neu.png",
+        "filename": "Asset_Logo_0086_EVN_neu.png",
+        "alt": null
+      },
+      "candidate_name": "EVN",
+      "confidence_hint": "low-acronym",
+      "domain": "evn.bg",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://evn.bg/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "EVN - Светлина. Топлина. Живот."
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0087_Evo_Logo.png",
+        "filename": "Asset_Logo_0087_Evo_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "Evo",
+      "confidence_hint": "low-acronym",
+      "domain": "evo.co.uk:443",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.evo.co.uk:443/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "evo | Supercar and performance car reviews and news"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0088_evu-za%CC%88hlwerk_Neu1.png",
+        "filename": "Asset_Logo_0088_evu-zählwerk_Neu1.png",
+        "alt": null
+      },
+      "candidate_name": "evu zählwerk Neu1",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": []
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0089_EVV_logo.png",
+        "filename": "Asset_Logo_0089_EVV_logo.png",
+        "alt": null
+      },
+      "candidate_name": "EVV",
+      "confidence_hint": "low-acronym",
+      "domain": "bistummainz.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://bistummainz.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "Bistum Mainz Startportal"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0090_EW-eichsfeldgas_neu.png",
+        "filename": "Asset_Logo_0090_EW-eichsfeldgas_neu.png",
+        "alt": null
+      },
+      "candidate_name": "EW eichsfeldgas",
+      "confidence_hint": "normal",
+      "domain": "verivox.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://www.verivox.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 0.5,
+        "matched_text": "VERIVOX | Tarife vergleichen & stressfrei sparen!"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0091_EWE_logo_neu.png",
+        "filename": "Asset_Logo_0091_EWE_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "EWE",
+      "confidence_hint": "low-acronym",
+      "domain": "ewe.com:443",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.ewe.com:443/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Die Energieversorgung der Zukunft | EWE AG"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0092_EWF-Energie_Waldeck_Frankenberg_logo_neu.png",
+        "filename": "Asset_Logo_0092_EWF-Energie_Waldeck_Frankenberg_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "EWF Energie Waldeck Frankenberg",
+      "confidence_hint": "normal",
+      "domain": "ewf.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.ewf.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "EWF Startseite - Energie Waldeck-Frankenberg GmbH"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0093_ewr_remscheid_neu.png",
+        "filename": "Asset_Logo_0093_ewr_remscheid_neu.png",
+        "alt": null
+      },
+      "candidate_name": "ewr remscheid",
+      "confidence_hint": "normal",
+      "domain": "ewr-remscheid.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.ewr-remscheid.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "EWR GmbH - Energie und Wasser für Remscheid"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0094_factur_neu.png",
+        "filename": "Asset_Logo_0094_factur_neu.png",
+        "alt": null
+      },
+      "candidate_name": "factur",
+      "confidence_hint": "normal",
+      "domain": "factur.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.factur.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "Home"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0095_FES_neu.png",
+        "filename": "Asset_Logo_0095_FES_neu.png",
+        "alt": null
+      },
+      "candidate_name": "FES",
+      "confidence_hint": "low-acronym",
+      "domain": "fes.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.fes.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "Friedrich-Ebert-Stiftung"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0096_Gasag-logo.png",
+        "filename": "Asset_Logo_0096_Gasag-logo.png",
+        "alt": null
+      },
+      "candidate_name": "Gasag",
+      "confidence_hint": "normal",
+      "domain": "gasag.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.gasag.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Berliner Energie: Ökostrom & Gas | GASAG"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0098_GDF-SUEZ_neu.png",
+        "filename": "Asset_Logo_0098_GDF-SUEZ_neu.png",
+        "alt": null
+      },
+      "candidate_name": "GDF SUEZ",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "engie.sk",
+          "particuliers.engie.fr",
+          "engie.com",
+          "en.newsroom.engie.com",
+          "gdfsuez.de"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0101_Gema_logo.png",
+        "filename": "Asset_Logo_0101_Gema_logo.png",
+        "alt": null
+      },
+      "candidate_name": "Gema",
+      "confidence_hint": "low-acronym",
+      "domain": "monteurzimmer.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.monteurzimmer.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "Günstige Unterkünfte für Monteure und Reisende | Monteurzimmer.de"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0102_Gemeindewerke_Ha%C3%9Floch_neu.png",
+        "filename": "Asset_Logo_0102_Gemeindewerke_Haßloch_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Gemeindewerke Haßloch",
+      "confidence_hint": "normal",
+      "domain": "gwhassloch.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://gwhassloch.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite - Gemeindewerke Haßloch"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0103_GEW-Logo_neu.png",
+        "filename": "Asset_Logo_0103_GEW-Logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "GEW",
+      "confidence_hint": "low-acronym",
+      "domain": "gew-hb.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.gew-hb.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "GEW Bremen | GEW - Bremen"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0104_gisa_neu.png",
+        "filename": "Asset_Logo_0104_gisa_neu.png",
+        "alt": null
+      },
+      "candidate_name": "gisa",
+      "confidence_hint": "low-acronym",
+      "domain": "firmenbuchgrundbuch.at",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.firmenbuchgrundbuch.at/de",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Amtliche Auszüge - Firmenbuch-, Grundbuch- & GISA"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0106_hanseWasser_neu.png",
+        "filename": "Asset_Logo_0106_hanseWasser_neu.png",
+        "alt": null
+      },
+      "candidate_name": "hanseWasser",
+      "confidence_hint": "normal",
+      "domain": "regenwasserbremen.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://regenwasserbremen.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Onlineportal - hanseWasser"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0107_heag-suedhessische-energie-ag_neu.png",
+        "filename": "Asset_Logo_0107_heag-suedhessische-energie-ag_neu.png",
+        "alt": null
+      },
+      "candidate_name": "heag suedhessische energie ag",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "bing.com",
+          "heag.de"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0108_heilbronner-versorgung_neu.png",
+        "filename": "Asset_Logo_0108_heilbronner-versorgung_neu.png",
+        "alt": null
+      },
+      "candidate_name": "heilbronner versorgung",
+      "confidence_hint": "normal",
+      "domain": "wir-fuer-heilbronn.com",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://wir-fuer-heilbronn.com/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 0.5,
+        "matched_text": "Startseite | Wir für Heilbronn e. V."
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0109_HeraGroup_neu.png",
+        "filename": "Asset_Logo_0109_HeraGroup_neu.png",
+        "alt": null
+      },
+      "candidate_name": "HeraGroup",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "pinterest.com",
+          "twitter.com",
+          "homedy.com",
+          "heragroup.vn",
+          "hepsiburada.com",
+          "heragroup.de",
+          "heragroup.com"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0117_IT-Consult_Halle_neu.png",
+        "filename": "Asset_Logo_0117_IT-Consult_Halle_neu.png",
+        "alt": null
+      },
+      "candidate_name": "IT Consult Halle",
+      "confidence_hint": "normal",
+      "domain": "tsa.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://tsa.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.33,
+        "impressum_score": 0.67,
+        "matched_text": "TSA - Startseite"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0120_kamp-lintfort_neu.png",
+        "filename": "Asset_Logo_0120_kamp-lintfort_neu.png",
+        "alt": null
+      },
+      "candidate_name": "kamp lintfort",
+      "confidence_hint": "normal",
+      "domain": "smokstore.eu",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.smokstore.eu/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Home - Smokstore Kamp-Lintfort"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0121_Kasseler_Verkehrs-_und_Versorgungs-GmbH_Logo.png",
+        "filename": "Asset_Logo_0121_Kasseler_Verkehrs-_und_Versorgungs-GmbH_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "Kasseler Verkehrs und Versorgungs GmbH",
+      "confidence_hint": "normal",
+      "domain": "kvvks.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.kvvks.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Kasseler Verkehrs- und Versorgungs-GmbH"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0122_KBA-Logo.png",
+        "filename": "Asset_Logo_0122_KBA-Logo.png",
+        "alt": null
+      },
+      "candidate_name": "KBA",
+      "confidence_hint": "low-acronym",
+      "domain": "retromotion.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://retromotion.com/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "Autoteile & originale Ersatzteile gÃ¼nstig kaufen â¤ï¸ Retromotion"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0123_Kelag.png",
+        "filename": "Asset_Logo_0123_Kelag.png",
+        "alt": null
+      },
+      "candidate_name": "Kelag",
+      "confidence_hint": "normal",
+      "domain": "woerthersee-gravel.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.woerthersee-gravel.com/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "Wörthersee Gravel Race -\nUCI Gravel World Series Race"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0125_Leitungspartner_2015.png",
+        "filename": "Asset_Logo_0125_Leitungspartner_2015.png",
+        "alt": null
+      },
+      "candidate_name": "Leitungspartner",
+      "confidence_hint": "normal",
+      "domain": "leitungspartner.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.leitungspartner.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Leitungspartner | Strom, Gas, Wasser, Wärme | in Düren & Merzenich"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0126_Lekker-Energie_neu.png",
+        "filename": "Asset_Logo_0126_Lekker-Energie_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Lekker Energie",
+      "confidence_hint": "normal",
+      "domain": "lekker.de:443",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.lekker.de:443/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Der Energieanbieter mit fairen Preisen | lekker Energie"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0127_LEW_lechwerke.png",
+        "filename": "Asset_Logo_0127_LEW_lechwerke.png",
+        "alt": null
+      },
+      "candidate_name": "LEW lechwerke",
+      "confidence_hint": "normal",
+      "domain": "lew.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.lew.de/fuer-zuhause",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "Strom, Telekommunikation & Energielösungen für Privatkunden"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0129_Linz_AG.png",
+        "filename": "Asset_Logo_0129_Linz_AG.png",
+        "alt": null
+      },
+      "candidate_name": "Linz AG",
+      "confidence_hint": "normal",
+      "domain": "linzag-telekom.at",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.linzag-telekom.at/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "LINZ AG TELEKOM – Ihr Business-Internetprovider"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0131_Logo-regioit.png",
+        "filename": "Asset_Logo_0131_Logo-regioit.png",
+        "alt": null
+      },
+      "candidate_name": "regioit",
+      "confidence_hint": "normal",
+      "domain": "offenedaten.aachen.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://offenedaten.aachen.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "Willkommen - Open Data Portal"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0134_logo_infrawest.png",
+        "filename": "Asset_Logo_0134_logo_infrawest.png",
+        "alt": null
+      },
+      "candidate_name": "infrawest",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "stadtbranche.de",
+          "stawag.de",
+          "aachen.city-advisor.de",
+          "infrawest.net",
+          "infrawest.de",
+          "infrawest.com"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0136_LVV_logo.png",
+        "filename": "Asset_Logo_0136_LVV_logo.png",
+        "alt": null
+      },
+      "candidate_name": "LVV",
+      "confidence_hint": "low-acronym",
+      "domain": "lvv-bildung.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://lvv-bildung.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "LVV Bildung | LVV - Die Aus- und Weiterbildungsdatenbank"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0137_mahanagar_gas_india_neu.png",
+        "filename": "Asset_Logo_0137_mahanagar_gas_india_neu.png",
+        "alt": null
+      },
+      "candidate_name": "mahanagar gas india",
+      "confidence_hint": "normal",
+      "domain": "mahanagargas.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.mahanagargas.com/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Mahanagar Gas: Pioneering Natural Gas Solutions in India"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0138_Main-Donau-Netzgesellschaft_neu.png",
+        "filename": "Asset_Logo_0138_Main-Donau-Netzgesellschaft_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Main Donau Netzgesellschaft",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "mainnetz.com",
+          "main-donau-netz.de",
+          "nordbayern.de",
+          "main-donau-netzgesellschaft.de",
+          "n-ergie-netz.de",
+          "main-donau-netzgesellschaft.com"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0139_Mainova_Logo.png",
+        "filename": "Asset_Logo_0139_Mainova_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "Mainova",
+      "confidence_hint": "normal",
+      "domain": "frankfurt-marathon.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.frankfurt-marathon.com/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Mainova Frankfurt Marathon"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0140_Miltenyi_Biotec.png",
+        "filename": "Asset_Logo_0140_Miltenyi_Biotec.png",
+        "alt": null
+      },
+      "candidate_name": "Miltenyi Biotec",
+      "confidence_hint": "normal",
+      "domain": "miltenyibiotec.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.miltenyibiotec.com/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Miltenyi Biotec"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0141_MITGAS_Logo.png",
+        "filename": "Asset_Logo_0141_MITGAS_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "MITGAS",
+      "confidence_hint": "normal",
+      "domain": "mitgas.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.mitgas.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Ihr zuverlässiger Erdgas-Anbieter | MITGAS"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0142_MVV_neu.png",
+        "filename": "Asset_Logo_0142_MVV_neu.png",
+        "alt": null
+      },
+      "candidate_name": "MVV",
+      "confidence_hint": "low-acronym",
+      "domain": "mvv-muenchen.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.mvv-muenchen.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "MVV"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0143_m_neu.png",
+        "filename": "Asset_Logo_0143_m_neu.png",
+        "alt": null
+      },
+      "candidate_name": "m",
+      "confidence_hint": "low-acronym",
+      "domain": "hummelfiguren.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.hummelfiguren.com/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Hummel Figuren - Offizieller Onlineshop der Hummel Manufaktur GmbH"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0144_N-ERGIE_NETZ_Neu.png",
+        "filename": "Asset_Logo_0144_N-ERGIE_NETZ_Neu.png",
+        "alt": null
+      },
+      "candidate_name": "N ERGIE NETZ",
+      "confidence_hint": "normal",
+      "domain": "magazin.n-ergie.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://magazin.n-ergie.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.67,
+        "impressum_score": 1.0,
+        "matched_text": "N-ERGIE Magazin – N-ERGIE Magazin"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0147_Netze_Duisburg_GmbH_neu.png",
+        "filename": "Asset_Logo_0147_Netze_Duisburg_GmbH_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Netze Duisburg GmbH",
+      "confidence_hint": "normal",
+      "domain": "netze-duisburg.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.netze-duisburg.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite - Netze Duisburg"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0149_New_AG_neu.png",
+        "filename": "Asset_Logo_0149_New_AG_neu.png",
+        "alt": null
+      },
+      "candidate_name": "New AG",
+      "confidence_hint": "normal",
+      "domain": "new.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.new.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Die NEW AG – Ihr starker Partner am Niederrhein | NEW AG"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0151_NordWestBahn_GmbH.png",
+        "filename": "Asset_Logo_0151_NordWestBahn_GmbH.png",
+        "alt": null
+      },
+      "candidate_name": "NordWestBahn GmbH",
+      "confidence_hint": "normal",
+      "domain": "nordwestbahn.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.nordwestbahn.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "NordWestBahn"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0152_Nuon_logo_svg.png",
+        "filename": "Asset_Logo_0152_Nuon_logo_svg.png",
+        "alt": null
+      },
+      "candidate_name": "Nuon svg",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "gaslicht.com",
+          "packages.fedoraproject.org"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0153_NVB-logo_neu.png",
+        "filename": "Asset_Logo_0153_NVB-logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "NVB",
+      "confidence_hint": "low-acronym",
+      "domain": "nvb.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.nvb.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "nvb Nordhorner Versorgungsbetriebe | Strom, Erdgas & mehr"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0154_Oldenburgisch_Ostfriesischer_Wasserverband_Log.png",
+        "filename": "Asset_Logo_0154_Oldenburgisch_Ostfriesischer_Wasserverband_Log.png",
+        "alt": null
+      },
+      "candidate_name": "Oldenburgisch Ostfriesischer Wasserverband Log",
+      "confidence_hint": "normal",
+      "domain": "oowv.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://www.oowv.de/",
+        "matched_on": "title",
+        "homepage_score": 0.75,
+        "impressum_score": 0.0,
+        "matched_text": "OOWV | Oldenburgisch-Ostfriesischer Wasserverband"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0155_PASM%20Telekom_Power%26Air%20Solutions.png",
+        "filename": "Asset_Logo_0155_PASM Telekom_Power&Air Solutions.png",
+        "alt": null
+      },
+      "candidate_name": "PASM Telekom Power&Air Solutions",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "eu.jmgo.com",
+          "ff.garena.com",
+          "rosenberg.de",
+          "gable.de",
+          "totalwar.com"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0157_Pfalzgas.png",
+        "filename": "Asset_Logo_0157_Pfalzgas.png",
+        "alt": null
+      },
+      "candidate_name": "Pfalzgas",
+      "confidence_hint": "normal",
+      "domain": "pfalzgas.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.pfalzgas.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "PFALZGAS GmbH – Der führende regionale Erdgasspezialist in Rheinland-Pfalz"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0158_pfalzwerkelogo_neu.png",
+        "filename": "Asset_Logo_0158_pfalzwerkelogo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "pfalzwerkelogo",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": []
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0160_PricewaterhouseCoopers_Logo.png",
+        "filename": "Asset_Logo_0160_PricewaterhouseCoopers_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "PricewaterhouseCoopers",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "wiwi-treff.de",
+          "munich-startup.de",
+          "presseportal.ch",
+          "sueddeutsche.de",
+          "pricewaterhousecoopers.de",
+          "pricewaterhousecoopers.com",
+          "pricewaterhousecoopers.ch",
+          "pricewaterhousecoopers.at"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0164_rewag_neu.png",
+        "filename": "Asset_Logo_0164_rewag_neu.png",
+        "alt": null
+      },
+      "candidate_name": "rewag",
+      "confidence_hint": "normal",
+      "domain": "rewag.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.rewag.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "REWAG | Strom, Gas, Wärme & Trinkwasser für Regensburg"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0165_Rheinenergie_logo.png",
+        "filename": "Asset_Logo_0165_Rheinenergie_logo.png",
+        "alt": null
+      },
+      "candidate_name": "Rheinenergie",
+      "confidence_hint": "normal",
+      "domain": "rheinenergie.com:443",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.rheinenergie.com:443/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Ihr Energieversorger aus der rheinischen Region - RheinEnergie"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0166_Rhenag_neu.png",
+        "filename": "Asset_Logo_0166_Rhenag_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Rhenag",
+      "confidence_hint": "normal",
+      "domain": "meine.rhenag.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://meine.rhenag.de/powercommerce/rhenag/fo/portal/start",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "rhenag: Ihr Energieversorger und Stadtwerke-Versteher"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0167_rku-logo_neu.png",
+        "filename": "Asset_Logo_0167_rku-logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "rku",
+      "confidence_hint": "low-acronym",
+      "domain": "rku.ch",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://rku.ch/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "RKU Beratungen"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0176_salzburgAG_neu.png",
+        "filename": "Asset_Logo_0176_salzburgAG_neu.png",
+        "alt": null
+      },
+      "candidate_name": "salzburgAG",
+      "confidence_hint": "normal",
+      "domain": "forsale.dynadot.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://forsale.dynadot.com/salzburgag.com?drefid=2071",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "For Sale Domain: salzburgag.com"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0182_SAP_logo.png",
+        "filename": "Asset_Logo_0182_SAP_logo.png",
+        "alt": null
+      },
+      "candidate_name": "SAP",
+      "confidence_hint": "low-acronym",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "sap.com",
+          "sap.de",
+          "sap.ch",
+          "sap.at"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0185_scottish-power-logo_neu.png",
+        "filename": "Asset_Logo_0185_scottish-power-logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "scottish power",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "scottishpower.com",
+          "scottishpower.co.uk",
+          "scottish-power.com"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0186_smartoptimo_Logo%20Neu.png",
+        "filename": "Asset_Logo_0186_smartoptimo_Logo Neu.png",
+        "alt": null
+      },
+      "candidate_name": "smartoptimo",
+      "confidence_hint": "normal",
+      "domain": "smartoptimo.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.smartoptimo.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "smartOPTIMO: Stadtwerke-Partner für Smart Meter Rollout"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0187_soluvia-energy-services_logo.png",
+        "filename": "Asset_Logo_0187_soluvia-energy-services_logo.png",
+        "alt": null
+      },
+      "candidate_name": "soluvia energy services",
+      "confidence_hint": "normal",
+      "domain": "soluvia-energy-services.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.soluvia-energy-services.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Soluvia Energy-Services - Soluvia Energy Services GmbH"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0189_spreegas_logo_neu.png",
+        "filename": "Asset_Logo_0189_spreegas_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "spreegas",
+      "confidence_hint": "normal",
+      "domain": "spreegas.rheingas.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://spreegas.rheingas.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Willkommen bei Rheingas Cottbus Spreegas"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0190_Stadtwerke%20Bonn.png",
+        "filename": "Asset_Logo_0190_Stadtwerke Bonn.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke Bonn",
+      "confidence_hint": "normal",
+      "domain": "swb-konzern.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.swb-konzern.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "Startseite"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0191_stadtwerke%20leipzig_logo_neu.png",
+        "filename": "Asset_Logo_0191_stadtwerke leipzig_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "stadtwerke leipzig",
+      "confidence_hint": "normal",
+      "domain": "wowiportal-stadtwerke.l.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://wowiportal-stadtwerke.l.de/swlwowi-portal-frontend/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Leipziger Stadtwerke Wowi Portal"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0192_stadtwerke%20mainz%20ag_neu.png",
+        "filename": "Asset_Logo_0192_stadtwerke mainz ag_neu.png",
+        "alt": null
+      },
+      "candidate_name": "stadtwerke mainz ag",
+      "confidence_hint": "normal",
+      "domain": "sponsoring.mainzer-stadtwerke.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.sponsoring.mainzer-stadtwerke.de/de",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Mainzer Stadtwerke AG"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0193_Stadtwerke%20St%20Wedel%20logo%20Neu.png",
+        "filename": "Asset_Logo_0193_Stadtwerke St Wedel logo Neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke St Wedel",
+      "confidence_hint": "normal",
+      "domain": "deine-stadtwerker-wedel.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://deine-stadtwerker-wedel.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": ""
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0195_stadtwerke-duelmen_logo_neu.png",
+        "filename": "Asset_Logo_0195_stadtwerke-duelmen_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "stadtwerke duelmen",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-westmuensterland.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-westmuensterland.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.5,
+        "impressum_score": 1.0,
+        "matched_text": "Home | Stadtwerke Westmünsterland Energiekooperation GmbH & Co. KG"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0196_Stadtwerke-Gie%C3%9Fen.png",
+        "filename": "Asset_Logo_0196_Stadtwerke-Gießen.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke Gießen",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-giessen.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-giessen.de/de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite - Stadtwerke Gießen AG"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0197_Stadtwerke-greifswald_neu.png",
+        "filename": "Asset_Logo_0197_Stadtwerke-greifswald_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke greifswald",
+      "confidence_hint": "normal",
+      "domain": "sw-greifswald.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.sw-greifswald.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Stadtwerke Greifswald GmbH: 100% kommunal"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0198_Stadtwerke-weissenfels_neu.png",
+        "filename": "Asset_Logo_0198_Stadtwerke-weissenfels_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke weissenfels",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-wsf.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-wsf.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Stadtwerke Weißenfels GmbH - Wir können mehr!"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0199_Stadtwerke-wo%CC%88rgl_neu.png",
+        "filename": "Asset_Logo_0199_Stadtwerke-wörgl_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke wörgl",
+      "confidence_hint": "normal",
+      "domain": "stww.at",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stww.at/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Stadtwerke Wörgl - Ihr Bürgerstadtwerk in der Region Wörgl"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0200_StadtwerkeDinslaken_logo.png",
+        "filename": "Asset_Logo_0200_StadtwerkeDinslaken_logo.png",
+        "alt": null
+      },
+      "candidate_name": "StadtwerkeDinslaken",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "back2action.de"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0201_stadtwerke_augsburg_neu.png",
+        "filename": "Asset_Logo_0201_stadtwerke_augsburg_neu.png",
+        "alt": null
+      },
+      "candidate_name": "stadtwerke augsburg",
+      "confidence_hint": "normal",
+      "domain": "sw-augsburg.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.sw-augsburg.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "Home"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0203_Stadtwerke_Backnang.png",
+        "filename": "Asset_Logo_0203_Stadtwerke_Backnang.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke Backnang",
+      "confidence_hint": "normal",
+      "domain": "swbk.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.swbk.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite der Stadtwerke Backnang"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0204_stadtwerke_backnang_neu.png",
+        "filename": "Asset_Logo_0204_stadtwerke_backnang_neu.png",
+        "alt": null
+      },
+      "candidate_name": "stadtwerke backnang",
+      "confidence_hint": "normal",
+      "domain": "backnangstrom.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.backnangstrom.de/",
+        "matched_on": "og_site_name",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Stadtwerke Backnang"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0205_stadtwerke_bad_kreuznach_neu.png",
+        "filename": "Asset_Logo_0205_stadtwerke_bad_kreuznach_neu.png",
+        "alt": null
+      },
+      "candidate_name": "stadtwerke bad kreuznach",
+      "confidence_hint": "normal",
+      "domain": "kreuznacherstadtwerke.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.kreuznacherstadtwerke.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.67,
+        "impressum_score": 1.0,
+        "matched_text": "Wir sorgen für Bad Kreuznach ❤️"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0206_Stadtwerke_Bochum.png",
+        "filename": "Asset_Logo_0206_Stadtwerke_Bochum.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke Bochum",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-bochum.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "http://www.stadtwerke-bochum.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Stadtwerke Bochum Ihr Energieversorger aus Bochum | seit 170 Jahren"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0209_stadtwerke_bremen_neu.png",
+        "filename": "Asset_Logo_0209_stadtwerke_bremen_neu.png",
+        "alt": null
+      },
+      "candidate_name": "stadtwerke bremen",
+      "confidence_hint": "normal",
+      "domain": "bremen-city.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://bremen-city.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.5,
+        "impressum_score": 0.5,
+        "matched_text": "Bremen City"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0210_Stadtwerke_burg_neu.png",
+        "filename": "Asset_Logo_0210_Stadtwerke_burg_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke burg",
+      "confidence_hint": "normal",
+      "domain": "swben-burg.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://swben-burg.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Home - Stadtwerke Burg Energienetze"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0211_Stadtwerke_Coesfeld_Logo.png",
+        "filename": "Asset_Logo_0211_Stadtwerke_Coesfeld_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke Coesfeld",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-coesfeld.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-coesfeld.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Stadtwerke Coesfeld: Ihr lokaler Energieanbieter in Coesfeld"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0212_Stadtwerke_dinslaken_neu.png",
+        "filename": "Asset_Logo_0212_Stadtwerke_dinslaken_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke dinslaken",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-dinslaken.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-dinslaken.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "günstige Energie von den Stadtwerken Dinslaken"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0213_Stadtwerke_Duelmen.png",
+        "filename": "Asset_Logo_0213_Stadtwerke_Duelmen.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke Duelmen",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-duelmen.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-duelmen.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite - Stadtwerke Dülmen"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0214_Stadtwerke_dueren_neu.png",
+        "filename": "Asset_Logo_0214_Stadtwerke_dueren_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke dueren",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-dueren.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-dueren.de/privatkunden",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Stadtwerke Düren ⚡ SWD Energieversorgung aus Düren"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0216_Stadtwerke_Duesseldorf_neu.png",
+        "filename": "Asset_Logo_0216_Stadtwerke_Duesseldorf_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke Duesseldorf",
+      "confidence_hint": "normal",
+      "domain": "swd-ag.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.swd-ag.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Strom und Gas für Düsseldorf und NRW | Stadtwerke Düsseldorf"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0217_stadtwerke_duisburg_neu.png",
+        "filename": "Asset_Logo_0217_stadtwerke_duisburg_neu.png",
+        "alt": null
+      },
+      "candidate_name": "stadtwerke duisburg",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "energiemarie.de",
+          "cio.de",
+          "stadtwerke-kundenkarte.de",
+          "aboalarm.de",
+          "stadtwerke-duisburg.com",
+          "stadtwerkeduisburg.de"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0218_Stadtwerke_Emmendingen_Logo.png",
+        "filename": "Asset_Logo_0218_Stadtwerke_Emmendingen_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke Emmendingen",
+      "confidence_hint": "normal",
+      "domain": "swe-emmendingen.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://swe-emmendingen.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Stadtwerke Emmendingen GmbH | Ökostrom und Erdgas für Südbaden"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0219_Stadtwerke_essen_neu.png",
+        "filename": "Asset_Logo_0219_Stadtwerke_essen_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke essen",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-essen.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-essen.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Strom und Gas für Essen - Startseite | Stadtwerke Essen"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0220_stadtwerke_flensburg_neu.png",
+        "filename": "Asset_Logo_0220_stadtwerke_flensburg_neu.png",
+        "alt": null
+      },
+      "candidate_name": "stadtwerke flensburg",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-flensburg.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-flensburg.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Stadtwerke Flensburg: Energieversorger aus dem Norden | Stadtwerke Flensburg"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0221_Stadtwerke_gie%C3%9Fen_neu.png",
+        "filename": "Asset_Logo_0221_Stadtwerke_gießen_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke gießen",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-giessen.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-giessen.de/de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite - Stadtwerke Gießen AG"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0222_stadtwerke_gu%CC%88tersloh_neu.png",
+        "filename": "Asset_Logo_0222_stadtwerke_gütersloh_neu.png",
+        "alt": null
+      },
+      "candidate_name": "stadtwerke gütersloh",
+      "confidence_hint": "normal",
+      "domain": "stadtbus-gt.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtbus-gt.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Stadtbus Gütersloh  | Stadtwerke Gütersloh"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0223_stadtwerke_heidelberg_neu.png",
+        "filename": "Asset_Logo_0223_stadtwerke_heidelberg_neu.png",
+        "alt": null
+      },
+      "candidate_name": "stadtwerke heidelberg",
+      "confidence_hint": "normal",
+      "domain": "netze-heidelberg.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.netze-heidelberg.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.5,
+        "impressum_score": 1.0,
+        "matched_text": "Ihr Netzbetreiber für Heidelberg und die Region"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0224_Stadtwerke_iserlohn_neu.png",
+        "filename": "Asset_Logo_0224_Stadtwerke_iserlohn_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke iserlohn",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-iserlohn.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-iserlohn.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite - Stadtwerke Iserlohn"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0225_Stadtwerke_kaiserslautern_neu.png",
+        "filename": "Asset_Logo_0225_Stadtwerke_kaiserslautern_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke kaiserslautern",
+      "confidence_hint": "normal",
+      "domain": "kaiserslautern.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://kaiserslautern.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.5,
+        "impressum_score": 0.5,
+        "matched_text": "Stadt Kaiserslautern"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0226_stadtwerke_kamp_lintfort_neu.png",
+        "filename": "Asset_Logo_0226_stadtwerke_kamp_lintfort_neu.png",
+        "alt": null
+      },
+      "candidate_name": "stadtwerke kamp lintfort",
+      "confidence_hint": "normal",
+      "domain": "swkl.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.swkl.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite - Stadtwerke Kamp-Lintfort GmbH"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0227_Stadtwerke_karlsruhe_neu.png",
+        "filename": "Asset_Logo_0227_Stadtwerke_karlsruhe_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke karlsruhe",
+      "confidence_hint": "normal",
+      "domain": "kvvh.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.kvvh.de/kvvh/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "Startseite"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0228_stadtwerke_kirn_neu.png",
+        "filename": "Asset_Logo_0228_stadtwerke_kirn_neu.png",
+        "alt": null
+      },
+      "candidate_name": "stadtwerke kirn",
+      "confidence_hint": "normal",
+      "domain": "kirner-land.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.kirner-land.de",
+        "matched_on": "impressum",
+        "homepage_score": 0.5,
+        "impressum_score": 1.0,
+        "matched_text": "Verbandsgemeinde Kirner Land: Verbandsgemeinde Kirner Land"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0229_Stadtwerke_Kusel_neu.png",
+        "filename": "Asset_Logo_0229_Stadtwerke_Kusel_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke Kusel",
+      "confidence_hint": "normal",
+      "domain": "kommunaldigital.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://www.kommunaldigital.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 0.5,
+        "matched_text": "KommunalDigital - Startseite | #KommunalDigital"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0230_Stadtwerke_leipzig_2013_neu.png",
+        "filename": "Asset_Logo_0230_Stadtwerke_leipzig_2013_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke leipzig",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "energiemarie.de",
+          "benzinpreis-aktuell.de",
+          "stromauskunft.de",
+          "companyhouse.de",
+          "stadtwerke-leipzig.de",
+          "stadtwerkeleipzig.de",
+          "stadtwerkeleipzig.com"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0231_Stadtwerke_luebeck_neu.png",
+        "filename": "Asset_Logo_0231_Stadtwerke_luebeck_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke luebeck",
+      "confidence_hint": "normal",
+      "domain": "swhl.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://www.swhl.de/",
+        "matched_on": "title",
+        "homepage_score": 0.5,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite  | Stadtwerke LÃ¼beck"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0232_Stadtwerke_luenen_neu.png",
+        "filename": "Asset_Logo_0232_Stadtwerke_luenen_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke luenen",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-luenen.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-luenen.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Willkommen bei den Stadtwerken Lünen: Stadtwerke Lünen"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0233_Stadtwerke_mainz_netze_neu.png",
+        "filename": "Asset_Logo_0233_Stadtwerke_mainz_netze_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke mainz netze",
+      "confidence_hint": "normal",
+      "domain": "mainzer-netze.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.mainzer-netze.de",
+        "matched_on": "impressum",
+        "homepage_score": 0.67,
+        "impressum_score": 1.0,
+        "matched_text": "Mainzer Netze: Ihr Netzbetreiber für Mainz"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0234_Stadtwerke_menden_neu.png",
+        "filename": "Asset_Logo_0234_Stadtwerke_menden_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke menden",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-menden.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-menden.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "- Stadtwerke Menden"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0235_Stadtwerke_mu%CC%88nster_logo_neu.png",
+        "filename": "Asset_Logo_0235_Stadtwerke_münster_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke münster",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-muenster.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-muenster.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite - Stadtwerke Münster"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0237_Stadtwerke_osnabrueck_2014_neu.png",
+        "filename": "Asset_Logo_0237_Stadtwerke_osnabrueck_2014_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke osnabrueck",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-osnabrueck.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-osnabrueck.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Energie, Wasser, Internet, Mobilität, Freizeit und Wohnen - Stadtwerke Osnabrück"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0238_Stadtwerke_Osnabru%CC%88ck_logo_neu.png",
+        "filename": "Asset_Logo_0238_Stadtwerke_Osnabrück_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke Osnabrück",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-osnabrueck.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-osnabrueck.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Energie, Wasser, Internet, Mobilität, Freizeit und Wohnen - Stadtwerke Osnabrück"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0239_Stadtwerke_soest_neu.png",
+        "filename": "Asset_Logo_0239_Stadtwerke_soest_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke soest",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "companyhouse.de",
+          "stadtwerke-soest.de",
+          "soest-stadtwerke.de",
+          "energiemarie.de",
+          "stromauskunft.de",
+          "stadtwerke-soest.com",
+          "stadtwerkesoest.de"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0240_Stadtwerke_Solingen.png",
+        "filename": "Asset_Logo_0240_Stadtwerke_Solingen.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke Solingen",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-solingen.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-solingen.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Stadtwerke Solingen GmbH"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0241_Stadtwerke_trier_neu.png",
+        "filename": "Asset_Logo_0241_Stadtwerke_trier_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke trier",
+      "confidence_hint": "normal",
+      "domain": "swt.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.swt.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite | SWT Stadtwerke Trier"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0242_Stadtwerke_tu%CC%88bingen_logo_neu.png",
+        "filename": "Asset_Logo_0242_Stadtwerke_tübingen_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke tübingen",
+      "confidence_hint": "normal",
+      "domain": "swtue.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.swtue.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Ihr regionaler Energieversorger - Stadtwerke Tübingen"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0243_Stadtwerke_Ulm.png",
+        "filename": "Asset_Logo_0243_Stadtwerke_Ulm.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke Ulm",
+      "confidence_hint": "normal",
+      "domain": "swu.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.swu.de/privatkunden",
+        "matched_on": "og_site_name",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "SWU Stadtwerke Ulm/Neu-Ulm GmbH"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0244_Stadtwerke_viernheim_neu.png",
+        "filename": "Asset_Logo_0244_Stadtwerke_viernheim_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke viernheim",
+      "confidence_hint": "normal",
+      "domain": "swv-netz.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://swv-netz.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite - Stadtwerke Viernheim Netz GmbH"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0245_Stadtwerke_Waiblingen%20Neu.png",
+        "filename": "Asset_Logo_0245_Stadtwerke_Waiblingen Neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke Waiblingen",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-waiblingen.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-waiblingen.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Website | Stadtwerke Waiblingen"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0246_Stadtwerke_walldorf_neu.png",
+        "filename": "Asset_Logo_0246_Stadtwerke_walldorf_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke walldorf",
+      "confidence_hint": "normal",
+      "domain": "mvv.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.mvv.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "MVV Energie AG – Energieversorgung, -lösungen und -produkte"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0247_Stadtwerke_wei%C3%9Fenfels_neu.png",
+        "filename": "Asset_Logo_0247_Stadtwerke_weißenfels_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke weißenfels",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-wsf.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-wsf.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Stadtwerke Weißenfels GmbH - Wir können mehr!"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0248_Stadtwerke_wesel_neu.png",
+        "filename": "Asset_Logo_0248_Stadtwerke_wesel_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke wesel",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-wesel.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://stadtwerke-wesel.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Mein Stadtwerk - Stadtwerke Wesel"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0249_Stadtwerke_Zeitz%20Neu.png",
+        "filename": "Asset_Logo_0249_Stadtwerke_Zeitz Neu.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke Zeitz",
+      "confidence_hint": "normal",
+      "domain": "industriepark-zeitz.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://www.industriepark-zeitz.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.5,
+        "impressum_score": 0.5,
+        "matched_text": "Industriepark Zeitz"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0250_stadt_bochum_neu.png",
+        "filename": "Asset_Logo_0250_stadt_bochum_neu.png",
+        "alt": null
+      },
+      "candidate_name": "stadt bochum",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-bochum.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "http://www.stadtwerke-bochum.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Stadtwerke Bochum Ihr Energieversorger aus Bochum | seit 170 Jahren"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0251_Staedtische_Werke_Kassel.png",
+        "filename": "Asset_Logo_0251_Staedtische_Werke_Kassel.png",
+        "alt": null
+      },
+      "candidate_name": "Staedtische Werke Kassel",
+      "confidence_hint": "normal",
+      "domain": "sw-kassel.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.sw-kassel.de/privatkunden/startseite",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Städtische Werke AG – bundesweit günstig bei Strom und Gas - Städtische Werke AG Kassel"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0252_STAWAG_logo_neu.png",
+        "filename": "Asset_Logo_0252_STAWAG_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "STAWAG",
+      "confidence_hint": "normal",
+      "domain": "stawag-energie.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stawag-energie.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "STAWAG Energie | STAWAG Energie GmbH"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0255_STRABAG_neu.png",
+        "filename": "Asset_Logo_0255_STRABAG_neu.png",
+        "alt": null
+      },
+      "candidate_name": "STRABAG",
+      "confidence_hint": "normal",
+      "domain": "strabag.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://strabag.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Willkommen bei STRABAG AG Deutschland"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0256_sta%CC%88dtische_Werke_Magdeburg_logo_neu.png",
+        "filename": "Asset_Logo_0256_städtische_Werke_Magdeburg_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "städtische Werke Magdeburg",
+      "confidence_hint": "normal",
+      "domain": "sw-magdeburg.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.sw-magdeburg.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.25,
+        "impressum_score": 1.0,
+        "matched_text": "SWM Magdeburg"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0257_Suewag_neu.png",
+        "filename": "Asset_Logo_0257_Suewag_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Suewag",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "suewag.com",
+          "suewag.de"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0258_SWDU_logo.png",
+        "filename": "Asset_Logo_0258_SWDU_logo.png",
+        "alt": null
+      },
+      "candidate_name": "SWDU",
+      "confidence_hint": "low-acronym",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "einloggen.net",
+          "text.ruhr",
+          "similarweb.com",
+          "yumpu.com",
+          "bericht-archiv.dvv.de",
+          "swdu.de",
+          "swdu.com"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0260_SWD_weiss.png",
+        "filename": "Asset_Logo_0260_SWD_weiss.png",
+        "alt": null
+      },
+      "candidate_name": "SWD",
+      "confidence_hint": "low-acronym",
+      "domain": "stadtlauf-dueren.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://stadtlauf-dueren.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "Stadtlauf Düren – Infos, Anmeldung & Strecke"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0261_SWK_stadtwerke_krefeld_GmbH_neu.png",
+        "filename": "Asset_Logo_0261_SWK_stadtwerke_krefeld_GmbH_neu.png",
+        "alt": null
+      },
+      "candidate_name": "SWK stadtwerke krefeld GmbH",
+      "confidence_hint": "normal",
+      "domain": "service.krefeld.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://service.krefeld.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.33,
+        "impressum_score": 1.0,
+        "matched_text": "Herzlich willkommen im Serviceportal der Stadt Krefeld | Serviceportal der Stadt Krefeld"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0262_SWM_neu.png",
+        "filename": "Asset_Logo_0262_SWM_neu.png",
+        "alt": null
+      },
+      "candidate_name": "SWM",
+      "confidence_hint": "low-acronym",
+      "domain": "energeasy.me",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://energeasy.me/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "Energiekosten senken mit Energeasy"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0263_sws_solingen.png",
+        "filename": "Asset_Logo_0263_sws_solingen.png",
+        "alt": null
+      },
+      "candidate_name": "sws solingen",
+      "confidence_hint": "normal",
+      "domain": "solingen-gehoert-uns.org",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://solingen-gehoert-uns.org/",
+        "matched_on": "impressum",
+        "homepage_score": 0.5,
+        "impressum_score": 0.5,
+        "matched_text": "Solingen gehört uns! | Verein zur Erhaltung und Förderung der kommunalen Daseinsvorsorge e.V."
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0264_SWT_Logo.png",
+        "filename": "Asset_Logo_0264_SWT_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "SWT",
+      "confidence_hint": "low-acronym",
+      "domain": "swt.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.swt.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite | SWT Stadtwerke Trier"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0265_Syna%20Logo%20Neu.png",
+        "filename": "Asset_Logo_0265_Syna Logo Neu.png",
+        "alt": null
+      },
+      "candidate_name": "Syna",
+      "confidence_hint": "low-acronym",
+      "domain": "staging.meine.syna.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://staging.meine.syna.de/home",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "meine Syna"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0266_technische_werke_schussental_logo_neu.png",
+        "filename": "Asset_Logo_0266_technische_werke_schussental_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "technische werke schussental",
+      "confidence_hint": "normal",
+      "domain": "messung.tws.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://messung.tws.de/login?1",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Technische Werke Schussental GmbH & Co. KG"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0267_tennet_logo_neu.png",
+        "filename": "Asset_Logo_0267_tennet_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "tennet",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "tennet.eu",
+          "welt.de",
+          "altkreisblitz.de",
+          "tagesschau.de",
+          "handelsblatt.com",
+          "tennet.de",
+          "tennet.at"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0268_Thuega_Logo_AG_neu.png",
+        "filename": "Asset_Logo_0268_Thuega_Logo_AG_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Thuega AG",
+      "confidence_hint": "normal",
+      "domain": "thuega-energie-gmbh.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.thuega-energie-gmbh.de/privatkunden.html",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Privatkunden | Thüga Energie GmbH"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0269_thueringer_energie_ag_neu.png",
+        "filename": "Asset_Logo_0269_thueringer_energie_ag_neu.png",
+        "alt": null
+      },
+      "candidate_name": "thueringer energie ag",
+      "confidence_hint": "normal",
+      "domain": "thueringerenergie.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.thueringerenergie.de/Default",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite | TEAG Thüringer Energie"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0273_trianel_logo_neu.png",
+        "filename": "Asset_Logo_0273_trianel_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "trianel",
+      "confidence_hint": "normal",
+      "domain": "trianel-luenen.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.trianel-luenen.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Trianel Kohlekraftwerk Lünen"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0274_TWL_Logo.png",
+        "filename": "Asset_Logo_0274_TWL_Logo.png",
+        "alt": null
+      },
+      "candidate_name": "TWL",
+      "confidence_hint": "low-acronym",
+      "domain": "twl-metering.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.twl-metering.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "TWL Metering | TWL Metering"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0275_To%CC%88nsmeier_neu.png",
+        "filename": "Asset_Logo_0275_Tönsmeier_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Tönsmeier",
+      "confidence_hint": "normal",
+      "domain": "euwid-recycling.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://www.euwid-recycling.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 0.5,
+        "matched_text": "EUWID Recycling und Entsorgung: Märkte • News • Preistrends"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0276_uewag_neu.png",
+        "filename": "Asset_Logo_0276_uewag_neu.png",
+        "alt": null
+      },
+      "candidate_name": "uewag",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "de-academic.com",
+          "highlight-web.de",
+          "yumpu.com",
+          "uewag.de",
+          "uewag.com"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0279_vattenfall-logo_neu.png",
+        "filename": "Asset_Logo_0279_vattenfall-logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "vattenfall",
+      "confidence_hint": "normal",
+      "domain": "vattenfall.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.vattenfall.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Vattenfall - Ihr Energieversorger für Ökostrom & Gas"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0280_Verbund_Logo_svg.png",
+        "filename": "Asset_Logo_0280_Verbund_Logo_svg.png",
+        "alt": null
+      },
+      "candidate_name": "Verbund svg",
+      "confidence_hint": "normal",
+      "domain": "svg.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://www.svg.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.5,
+        "impressum_score": 0.5,
+        "matched_text": "SVG - Dienstleistungen für die Transport- & Logistikbranche"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0281_Vereinigte_Stadtwerke.png",
+        "filename": "Asset_Logo_0281_Vereinigte_Stadtwerke.png",
+        "alt": null
+      },
+      "candidate_name": "Vereinigte Stadtwerke",
+      "confidence_hint": "normal",
+      "domain": "vereinigte-stadtwerke.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.vereinigte-stadtwerke.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "VS Startseite - Vereinigte Stadtwerke GmbH"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0283_VSG.png",
+        "filename": "Asset_Logo_0283_VSG.png",
+        "alt": null
+      },
+      "candidate_name": "VSG",
+      "confidence_hint": "low-acronym",
+      "domain": "vsg-ammerland.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.vsg-ammerland.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "VSG Ammerland – Spitzenvolleyball im Ammerland"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0284_WEP_Wa%CC%88rme_Energie_Wasser_Veriovox_Tochter_neu.png",
+        "filename": "Asset_Logo_0284_WEP_Wärme_Energie_Wasser_Veriovox_Tochter_neu.png",
+        "alt": null
+      },
+      "candidate_name": "WEP Wärme Energie Wasser Veriovox Tochter",
+      "confidence_hint": "check-subsidiary",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": []
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0287_Wiener_Stadtwerke.png",
+        "filename": "Asset_Logo_0287_Wiener_Stadtwerke.png",
+        "alt": null
+      },
+      "candidate_name": "Wiener Stadtwerke",
+      "confidence_hint": "normal",
+      "domain": "wienerstadtwerke.at",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.wienerstadtwerke.at/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Wiener Stadtwerke – Unser Antrieb. Eure Stadt - Wiener Stadtwerke"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0289_Wien_IT.png",
+        "filename": "Asset_Logo_0289_Wien_IT.png",
+        "alt": null
+      },
+      "candidate_name": "Wien IT",
+      "confidence_hint": "normal",
+      "domain": "wienit.at",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.wienit.at/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Startseite - WienIT"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0290_wingas_logo.png",
+        "filename": "Asset_Logo_0290_wingas_logo.png",
+        "alt": null
+      },
+      "candidate_name": "wingas",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "de-academic.com",
+          "portalderwirtschaft.de",
+          "companyhouse.de",
+          "kommunaldirekt.de",
+          "wingas.de",
+          "wingas.com",
+          "wingas.ch",
+          "wingas.at"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0291_Wipro_neu.png",
+        "filename": "Asset_Logo_0291_Wipro_neu.png",
+        "alt": null
+      },
+      "candidate_name": "Wipro",
+      "confidence_hint": "normal",
+      "domain": "wipro.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.wipro.com/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Wipro | Consulting-Led and AI-Powered Technology Services & Consulting Company"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0292_Wuppertaler_Stadtwerke.png",
+        "filename": "Asset_Logo_0292_Wuppertaler_Stadtwerke.png",
+        "alt": null
+      },
+      "candidate_name": "Wuppertaler Stadtwerke",
+      "confidence_hint": "normal",
+      "domain": "wsw-online.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.wsw-online.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "WSW Wuppertaler Stadtwerke: Wuppertaler Stadtwerke"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0293_ZEAG_energie_logo_neu.png",
+        "filename": "Asset_Logo_0293_ZEAG_energie_logo_neu.png",
+        "alt": null
+      },
+      "candidate_name": "ZEAG energie",
+      "confidence_hint": "normal",
+      "domain": "zeag-energie.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.zeag-energie.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Willkommen bei der ZEAG – Ihr regionaler Energieversorger - ZEAG Energie AG"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0294_Zeiss_logo.png",
+        "filename": "Asset_Logo_0294_Zeiss_logo.png",
+        "alt": null
+      },
+      "candidate_name": "Zeiss",
+      "confidence_hint": "normal",
+      "domain": "zeiss.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.zeiss.de/corporate/home.html",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Mit Lösungen die Zukunft gestalten | ZEISS"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0295_U%CC%88berlandwerke-Gro%C3%9F-Gerau_Neu1.png",
+        "filename": "Asset_Logo_0295_Überlandwerke-Groß-Gerau_Neu1.png",
+        "alt": null
+      },
+      "candidate_name": "Überlandwerke Groß Gerau Neu1",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": []
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Asset_Logo_0296_Stromnetz-Hamburg-Logo.png",
+        "filename": "Asset_Logo_0296_Stromnetz-Hamburg-Logo.png",
+        "alt": null
+      },
+      "candidate_name": "Stromnetz Hamburg",
+      "confidence_hint": "normal",
+      "domain": "hire.stromnetz-hamburg.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://hire.stromnetz-hamburg.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Stromnetz Hamburg GmbH: Offene Stellen"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/AVU_400x120.jpg",
+        "filename": "AVU_400x120.jpg",
+        "alt": null
+      },
+      "candidate_name": "AVU",
+      "confidence_hint": "low-acronym",
+      "domain": "avu.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.avu.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "AVU: Energieversorgung | regional & nachhaltig"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/BAsset_Logo_19_S_Energy_400.png",
+        "filename": "BAsset_Logo_19_S_Energy_400.png",
+        "alt": null
+      },
+      "candidate_name": "BAsset 19 S Energy 400",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": []
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/BonnNetz_200.jpg",
+        "filename": "BonnNetz_200.jpg",
+        "alt": null
+      },
+      "candidate_name": "BonnNetz 200",
+      "confidence_hint": "normal",
+      "domain": "bonn-netz.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://www.bonn-netz.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 0.5,
+        "matched_text": "Startseite: Bonn-Netz GmbH"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/DB.jpg",
+        "filename": "DB.jpg",
+        "alt": null
+      },
+      "candidate_name": "DB",
+      "confidence_hint": "low-acronym",
+      "domain": "giessen-schranke.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.giessen-schranke.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "BÜ Gießen (Lahnparkstrasse) - Schrankenprognose"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/DEW21_400.png",
+        "filename": "DEW21_400.png",
+        "alt": null
+      },
+      "candidate_name": "DEW21 400",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": []
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Duisburger_Versorgungs-_und_Verkehrsgesellschaft_logo_400.png",
+        "filename": "Duisburger_Versorgungs-_und_Verkehrsgesellschaft_logo_400.png",
+        "alt": null
+      },
+      "candidate_name": "Duisburger Versorgungs und Verkehrsgesellschaft 400",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": []
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/EnBW_400.png",
+        "filename": "EnBW_400.png",
+        "alt": null
+      },
+      "candidate_name": "EnBW 400",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "kona-forum.de",
+          "smart-emotion.de",
+          "vaielettrico.it",
+          "dmt-puls.de",
+          "moovitapp.com"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Enervie_logo_400.png",
+        "filename": "Enervie_logo_400.png",
+        "alt": null
+      },
+      "candidate_name": "Enervie 400",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": []
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/enni.png",
+        "filename": "enni.png",
+        "alt": null
+      },
+      "candidate_name": "enni",
+      "confidence_hint": "low-acronym",
+      "domain": "intranet.enni.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://intranet.enni.de/home.html",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Home: ENNI"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/evu-zaehlwerk_400.png",
+        "filename": "evu-zaehlwerk_400.png",
+        "alt": null
+      },
+      "candidate_name": "evu zaehlwerk 400",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": []
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/GASAG_logo.svg",
+        "filename": "GASAG_logo.svg",
+        "alt": null
+      },
+      "candidate_name": "GASAG",
+      "confidence_hint": "normal",
+      "domain": "gasag-gruppe.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.gasag-gruppe.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Berliner Energie. So wie Ihr sie wollt. | GASAG-Gruppe"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Gelsenwasser_LOGO_2014_400.png",
+        "filename": "Gelsenwasser_LOGO_2014_400.png",
+        "alt": null
+      },
+      "candidate_name": "Gelsenwasser 400",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "gelsenwasser.de",
+          "onlineservice.gelsenwasser.de",
+          "germanwaterpartnership.de"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/GWG%20Pure%20Energie_NEU-freigestellt.png",
+        "filename": "GWG Pure Energie_NEU-freigestellt.png",
+        "alt": null
+      },
+      "candidate_name": "GWG Pure Energie",
+      "confidence_hint": "normal",
+      "domain": "pure-energien.com",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://pure-energien.com/",
+        "matched_on": "impressum",
+        "homepage_score": 0.67,
+        "impressum_score": 0.67,
+        "matched_text": "Pure Energien GmbH aus Ingolstadt - Leben ohne Energiekosten"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Kelag_Logo_400.png",
+        "filename": "Kelag_Logo_400.png",
+        "alt": null
+      },
+      "candidate_name": "Kelag 400",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "bsk.kelag.at",
+          "services.kelag.at",
+          "kelag-international.com",
+          "kelag.at"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/kns.png",
+        "filename": "kns.png",
+        "alt": null
+      },
+      "candidate_name": "kns",
+      "confidence_hint": "low-acronym",
+      "domain": "kns-kr.com",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://kns-kr.com/english",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "KNS Inc."
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/L-Stadtwerke-logo_200x80.png",
+        "filename": "L-Stadtwerke-logo_200x80.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke",
+      "confidence_hint": "normal",
+      "domain": "muenchen.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.muenchen.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 1.0,
+        "matched_text": "muenchen.de - Das offizielle Stadtportal für München - muenchen.de"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Leitungspartner_2015_400.png",
+        "filename": "Leitungspartner_2015_400.png",
+        "alt": null
+      },
+      "candidate_name": "Leitungspartner 400",
+      "confidence_hint": "normal",
+      "domain": "einspeiser.leitungspartner.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://einspeiser.leitungspartner.de/",
+        "matched_on": "title",
+        "homepage_score": 0.5,
+        "impressum_score": 0.0,
+        "matched_text": "Einspeiserprozess - Leitungspartner GmbH"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/mainzer%20netze%20logo_400x126.png",
+        "filename": "mainzer netze logo_400x126.png",
+        "alt": null
+      },
+      "candidate_name": "mainzer netze",
+      "confidence_hint": "normal",
+      "domain": "mainzer-netze.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.mainzer-netze.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Mainzer Netze: Ihr Netzbetreiber für Mainz"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Niederrheinwerke_Viersen_mobil_GmbH-_NEUfreigestellt.png",
+        "filename": "Niederrheinwerke_Viersen_mobil_GmbH-_NEUfreigestellt.png",
+        "alt": null
+      },
+      "candidate_name": "Niederrheinwerke Viersen mobil GmbH NEUfreigestellt",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "bing.com",
+          "northdata.com",
+          "ff.garena.com"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Oldenburgisch_Ostfriesischer_Wasserverband_Log_400.png",
+        "filename": "Oldenburgisch_Ostfriesischer_Wasserverband_Log_400.png",
+        "alt": null
+      },
+      "candidate_name": "Oldenburgisch Ostfriesischer Wasserverband Log 400",
+      "confidence_hint": "normal",
+      "domain": "oowv.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://www.oowv.de/",
+        "matched_on": "title",
+        "homepage_score": 0.6,
+        "impressum_score": 0.0,
+        "matched_text": "OOWV | Oldenburgisch-Ostfriesischer Wasserverband"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/pasm_logo_400.png",
+        "filename": "pasm_logo_400.png",
+        "alt": null
+      },
+      "candidate_name": "pasm 400",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "polish.wirelesssignal-jammer.com",
+          "germano.com.pl",
+          "h5p.it.ntnu.no"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/rheinenergie.png",
+        "filename": "rheinenergie.png",
+        "alt": null
+      },
+      "candidate_name": "rheinenergie",
+      "confidence_hint": "normal",
+      "domain": "rheinenergie.com:443",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.rheinenergie.com:443/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Ihr Energieversorger aus der rheinischen Region - RheinEnergie"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/stadtwerke_bielefeld.png",
+        "filename": "stadtwerke_bielefeld.png",
+        "alt": null
+      },
+      "candidate_name": "stadtwerke bielefeld",
+      "confidence_hint": "normal",
+      "domain": "stadtwerke-bielefeld.de",
+      "status": "verified",
+      "verification": {
+        "final_url": "https://www.stadtwerke-bielefeld.de/",
+        "matched_on": "title",
+        "homepage_score": 1.0,
+        "impressum_score": 0.0,
+        "matched_text": "Energie, Wärme, Gas und Wasser für Bielefeld - Stadtwerke Bielefeld"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/Stadtwerke_Luebeck_400.png",
+        "filename": "Stadtwerke_Luebeck_400.png",
+        "alt": null
+      },
+      "candidate_name": "Stadtwerke Luebeck 400",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "swhl.de",
+          "sur.ly"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/stw_guetersloh_400.png",
+        "filename": "stw_guetersloh_400.png",
+        "alt": null
+      },
+      "candidate_name": "stw guetersloh 400",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "energiemarie.de",
+          "fcguetersloh.de",
+          "guetersloh.de",
+          "stadtwerke-gt.de"
+        ]
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/SW_Hamm_396x226.png",
+        "filename": "SW_Hamm_396x226.png",
+        "alt": null
+      },
+      "candidate_name": "SW Hamm",
+      "confidence_hint": "normal",
+      "domain": "verivox.de",
+      "status": "likely",
+      "verification": {
+        "final_url": "https://www.verivox.de/",
+        "matched_on": "impressum",
+        "homepage_score": 0.0,
+        "impressum_score": 0.5,
+        "matched_text": "VERIVOX | Tarife vergleichen & stressfrei sparen!"
+      }
+    },
+    {
+      "logo": {
+        "image_url": "https://www.cronos.de/files/Alle%20Kundenlogos/westnetz-logo_neu.svg",
+        "filename": "westnetz-logo_neu.svg",
+        "alt": null
+      },
+      "candidate_name": "westnetz",
+      "confidence_hint": "normal",
+      "domain": null,
+      "status": "unresolved",
+      "verification": {
+        "candidates_tried": [
+          "westnetz.de",
+          "westnetz.com",
+          "westnetz.ch"
+        ]
+      }
+    }
+  ]
+}
